@@ -10,4 +10,6 @@ set(SOURCES
 
 add_library(physics SHARED ${SOURCES})
 
+target_compile_definitions(physics PRIVATE PHYSICS_EXPORT)
+
 target_include_directories(physics PUBLIC include)

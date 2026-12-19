@@ -111,7 +111,7 @@ simplecalculator_EXTERNAL_OBJECTS =
 simplecalculator: CMakeFiles/simplecalculator.dir/src/main.cpp.o
 simplecalculator: CMakeFiles/simplecalculator.dir/calculator/src/calculator.cpp.o
 simplecalculator: CMakeFiles/simplecalculator.dir/build.make
-simplecalculator: maths/libmaths.a
+simplecalculator: /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/physics/bin/libmaths.a
 simplecalculator: physics/libphysics.dylib
 simplecalculator: CMakeFiles/simplecalculator.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable simplecalculator"

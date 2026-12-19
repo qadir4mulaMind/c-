@@ -1,2 +1,2 @@
-/usr/bin/ar qc libmaths.a CMakeFiles/maths.dir/src/maths.cpp.o
-/opt/homebrew/opt/llvm/bin/llvm-ranlib libmaths.a
+/usr/bin/ar qc /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/physics/bin/libmaths.a CMakeFiles/maths.dir/src/maths.cpp.o
+/opt/homebrew/opt/llvm/bin/llvm-ranlib /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/physics/bin/libmaths.a

@@ -1,3 +1,3 @@
 file(REMOVE_RECURSE
-  "libmaths.a"
+  "/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/physics/bin/libmaths.a"
 )

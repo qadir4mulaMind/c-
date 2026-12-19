@@ -10,11 +10,12 @@ set(SOURCES
 )
 
 add_subdirectory(maths)
+add_subdirectory(physics)
 
-include_directories(calculator/include)
+include_directories(calculator/include physics/include)
 
 add_executable(simplecalculator ${SOURCES})
 
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
-target_link_libraries(simplecalculator maths)
+target_link_libraries(simplecalculator maths physics)

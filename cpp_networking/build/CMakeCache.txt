@@ -15,7 +15,7 @@
 ########################
 
 //This is for the ADVANCED_API
-ADVANCED_API_ENABLE:BOOL=OFF
+ADVANCED_API_ENABLE:BOOL=ON
 
 //Path to a program.
 CMAKE_ADDR2LINE:FILEPATH=/opt/homebrew/opt/llvm/bin/llvm-addr2line
@@ -250,6 +250,15 @@ maths_IS_TOP_LEVEL:STATIC=OFF
 maths_SOURCE_DIR:STATIC=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/maths
 
 //Value Computed by CMake
+physics_BINARY_DIR:STATIC=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/physics
+
+//Value Computed by CMake
+physics_IS_TOP_LEVEL:STATIC=OFF
+
+//Value Computed by CMake
+physics_SOURCE_DIR:STATIC=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/physics
+
+//Value Computed by CMake
 simplecalculator_BINARY_DIR:STATIC=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build
 
 //Value Computed by CMake
@@ -376,7 +385,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=2
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=3
 //ADVANCED property for variable: CMAKE_OBJCOPY
 CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJDUMP

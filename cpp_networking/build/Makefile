@@ -143,6 +143,19 @@ maths/fast:
 .PHONY : maths/fast
 
 #=============================================================================
+# Target rules for targets named physics
+
+# Build rule for target.
+physics: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 physics
+.PHONY : physics
+
+# fast build rule for target.
+physics/fast:
+	$(MAKE) $(MAKESILENT) -f physics/CMakeFiles/physics.dir/build.make physics/CMakeFiles/physics.dir/build
+.PHONY : physics/fast
+
+#=============================================================================
 # Convenience rules to build test dependencies.
 
 # Build the dependencies of a test.
@@ -207,6 +220,7 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... maths"
+	@echo "... physics"
 	@echo "... simplecalculator"
 	@echo "... calculator/src/calculator.o"
 	@echo "... calculator/src/calculator.i"

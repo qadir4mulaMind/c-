@@ -510,4 +510,5 @@ CMakeFiles/simplecalculator.dir/src/main.cpp.o: \
   /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__type_traits/is_char_like_type.h \
   /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/ostream \
   /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/calculator/include/calculator.h \
-  /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/maths/include/maths.h
+  /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/maths/include/maths.h \
+  /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/physics/include/physics.h

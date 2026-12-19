@@ -65,20 +65,24 @@ CMAKE_BINARY_DIR = /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networki
 # The main recursive "all" target.
 all: CMakeFiles/simplecalculator.dir/all
 all: maths/all
+all: physics/all
 .PHONY : all
 
 # The main recursive "codegen" target.
 codegen: CMakeFiles/simplecalculator.dir/codegen
 codegen: maths/codegen
+codegen: physics/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
 preinstall: maths/preinstall
+preinstall: physics/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
 clean: CMakeFiles/simplecalculator.dir/clean
 clean: maths/clean
+clean: physics/clean
 .PHONY : clean
 
 #=============================================================================
@@ -101,18 +105,38 @@ maths/clean: maths/CMakeFiles/maths.dir/clean
 .PHONY : maths/clean
 
 #=============================================================================
+# Directory level rules for directory physics
+
+# Recursive "all" directory target.
+physics/all: physics/CMakeFiles/physics.dir/all
+.PHONY : physics/all
+
+# Recursive "codegen" directory target.
+physics/codegen: physics/CMakeFiles/physics.dir/codegen
+.PHONY : physics/codegen
+
+# Recursive "preinstall" directory target.
+physics/preinstall:
+.PHONY : physics/preinstall
+
+# Recursive "clean" directory target.
+physics/clean: physics/CMakeFiles/physics.dir/clean
+.PHONY : physics/clean
+
+#=============================================================================
 # Target rules for target CMakeFiles/simplecalculator.dir
 
 # All Build rule for target.
 CMakeFiles/simplecalculator.dir/all: maths/CMakeFiles/maths.dir/all
+CMakeFiles/simplecalculator.dir/all: physics/CMakeFiles/physics.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simplecalculator.dir/build.make CMakeFiles/simplecalculator.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simplecalculator.dir/build.make CMakeFiles/simplecalculator.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles --progress-num=3,4,5 "Built target simplecalculator"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles --progress-num=5,6,7 "Built target simplecalculator"
 .PHONY : CMakeFiles/simplecalculator.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/simplecalculator.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles 5
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles 7
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/simplecalculator.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles 0
 .PHONY : CMakeFiles/simplecalculator.dir/rule
@@ -124,7 +148,7 @@ simplecalculator: CMakeFiles/simplecalculator.dir/rule
 # codegen rule for target.
 CMakeFiles/simplecalculator.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simplecalculator.dir/build.make CMakeFiles/simplecalculator.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles --progress-num=3,4,5 "Finished codegen for target simplecalculator"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles --progress-num=5,6,7 "Finished codegen for target simplecalculator"
 .PHONY : CMakeFiles/simplecalculator.dir/codegen
 
 # clean rule for target.
@@ -163,6 +187,38 @@ maths/CMakeFiles/maths.dir/codegen:
 maths/CMakeFiles/maths.dir/clean:
 	$(MAKE) $(MAKESILENT) -f maths/CMakeFiles/maths.dir/build.make maths/CMakeFiles/maths.dir/clean
 .PHONY : maths/CMakeFiles/maths.dir/clean
+
+#=============================================================================
+# Target rules for target physics/CMakeFiles/physics.dir
+
+# All Build rule for target.
+physics/CMakeFiles/physics.dir/all:
+	$(MAKE) $(MAKESILENT) -f physics/CMakeFiles/physics.dir/build.make physics/CMakeFiles/physics.dir/depend
+	$(MAKE) $(MAKESILENT) -f physics/CMakeFiles/physics.dir/build.make physics/CMakeFiles/physics.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles --progress-num=3,4 "Built target physics"
+.PHONY : physics/CMakeFiles/physics.dir/all
+
+# Build rule for subdir invocation for target.
+physics/CMakeFiles/physics.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 physics/CMakeFiles/physics.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles 0
+.PHONY : physics/CMakeFiles/physics.dir/rule
+
+# Convenience name for target.
+physics: physics/CMakeFiles/physics.dir/rule
+.PHONY : physics
+
+# codegen rule for target.
+physics/CMakeFiles/physics.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f physics/CMakeFiles/physics.dir/build.make physics/CMakeFiles/physics.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles --progress-num=3,4 "Finished codegen for target physics"
+.PHONY : physics/CMakeFiles/physics.dir/codegen
+
+# clean rule for target.
+physics/CMakeFiles/physics.dir/clean:
+	$(MAKE) $(MAKESILENT) -f physics/CMakeFiles/physics.dir/build.make physics/CMakeFiles/physics.dir/clean
+.PHONY : physics/CMakeFiles/physics.dir/clean
 
 #=============================================================================
 # Targets to build the dependencies of tests.

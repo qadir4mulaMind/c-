@@ -2,6 +2,7 @@
 #include <stdexcept>
 #include "calculator.h"
 #include "maths.h"
+#include "physics.h"
 
 int main() {
     Calculator calc;
@@ -39,6 +40,8 @@ int main() {
     #ifdef ADVANCED_API
     std::cout << "power: " << MathFunction::power(2,3) << std::endl;
     #endif
+
+    std::cout << "Potential energy: " << Physics::calculatePotentialEnergy(23, 9.8, 10) << std::endl;
 
     return 0;
 }

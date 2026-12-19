@@ -40,6 +40,7 @@ endif()
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
   include("/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/maths/cmake_install.cmake")
+  include("/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/physics/cmake_install.cmake")
 
 endif()
 

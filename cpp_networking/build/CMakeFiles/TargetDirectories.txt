@@ -4,3 +4,6 @@
 /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/maths/CMakeFiles/maths.dir
 /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/maths/CMakeFiles/edit_cache.dir
 /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/maths/CMakeFiles/rebuild_cache.dir
+/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/physics/CMakeFiles/physics.dir
+/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/physics/CMakeFiles/edit_cache.dir
+/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/physics/CMakeFiles/rebuild_cache.dir

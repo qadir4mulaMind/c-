@@ -2269,8 +2269,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-ZyFgfj"
-      binary: "/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-ZyFgfj"
+      source: "/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-vLjsBs"
+      binary: "/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-vLjsBs"
     cmakeVariables:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/opt/homebrew/Cellar/llvm/23.1.6/bin/clang-scan-deps"
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
@@ -2284,12 +2284,12 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: '/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-ZyFgfj'
+        Change Dir: '/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-vLjsBs'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_fc385/fast
-        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_fc385.dir/build.make CMakeFiles/cmTC_fc385.dir/build
-        Building C object CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o
-        /opt/homebrew/opt/llvm/bin/clang   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_7aa45/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_7aa45.dir/build.make CMakeFiles/cmTC_7aa45.dir/build
+        Building C object CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o
+        /opt/homebrew/opt/llvm/bin/clang   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
         Homebrew clang version 23.1.6
         Target: arm64-apple-darwin27.2.0
         Thread model: posix
@@ -2299,7 +2299,7 @@ events:
         User configuration file directory: /Users/abdulqadir/.config/clang
         clang: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
          (in-process)
-         "/opt/homebrew/Cellar/llvm/23.1.6/bin/clang-23" -cc1 -triple arm64-apple-macosx27.2.0 -Wundef-prefix=TARGET_OS_ -Werror=undef-prefix -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf-no-reserve -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fobjc-msgsend-class-selector-stubs -target-sdk-version=27.2 -fdepfile-entry=/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/SDKSettings.json -fcompatibility-qualified-id-block-type-checking -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.4a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -tune-cpu apple-m5 -debugger-tuning=lldb -gsimple-template-names=simple -debug-forward-template-params -fdebug-compilation-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-ZyFgfj -target-linker-version 27106.1 -v -fcoverage-compilation-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-ZyFgfj -resource-dir /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23 -dependency-file CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/local/include -internal-isystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/Library/Frameworks -ferror-limit 19 -stack-protector 1 -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fdwarf2-cfi-asm -o CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
+         "/opt/homebrew/Cellar/llvm/23.1.6/bin/clang-23" -cc1 -triple arm64-apple-macosx27.2.0 -Wundef-prefix=TARGET_OS_ -Werror=undef-prefix -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf-no-reserve -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fobjc-msgsend-class-selector-stubs -target-sdk-version=27.2 -fdepfile-entry=/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/SDKSettings.json -fcompatibility-qualified-id-block-type-checking -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.4a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -tune-cpu apple-m5 -debugger-tuning=lldb -gsimple-template-names=simple -debug-forward-template-params -fdebug-compilation-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-vLjsBs -target-linker-version 27106.1 -v -fcoverage-compilation-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-vLjsBs -resource-dir /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23 -dependency-file CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/local/include -internal-isystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/Library/Frameworks -ferror-limit 19 -stack-protector 1 -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fdwarf2-cfi-asm -o CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
         clang -cc1 version 23.1.6 based upon LLVM 23.1.6 default target arm64-apple-darwin27.2.0
         ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/local/include"
         ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/Library/Frameworks"
@@ -2310,8 +2310,8 @@ events:
          /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/Frameworks (framework directory)
          /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/SubFrameworks (framework directory)
         End of search list.
-        Linking C executable cmTC_fc385
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_fc385.dir/link.txt --verbose=1
+        Linking C executable cmTC_7aa45
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7aa45.dir/link.txt --verbose=1
         Homebrew clang version 23.1.6
         Target: arm64-apple-darwin27.2.0
         Thread model: posix
@@ -2319,7 +2319,7 @@ events:
         Configuration file: /opt/homebrew/Cellar/llvm/23.1.6/etc/clang/arm64-apple-darwin27.cfg
         System configuration file directory: /opt/homebrew/Cellar/llvm/23.1.6/etc/clang
         User configuration file directory: /Users/abdulqadir/.config/clang
-         "/usr/bin/ld" -demangle -lto_library /opt/homebrew/Cellar/llvm/23.1.6/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_fc385 -L/opt/homebrew/opt/llvm/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o -lSystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/lib/darwin/libclang_rt.osx.a
+         "/usr/bin/ld" -demangle -lto_library /opt/homebrew/Cellar/llvm/23.1.6/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_7aa45 -L/opt/homebrew/opt/llvm/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o -lSystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/lib/darwin/libclang_rt.osx.a
         @(#)PROGRAM:ld PROJECT:ld-27106.1
         BUILD 19:06:34 Oct 19 2026
         configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
@@ -2331,7 +2331,7 @@ events:
         	/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/lib/swift
         Framework search paths:
         	/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/Frameworks
-        /opt/homebrew/opt/llvm/bin/clang  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names -L/opt/homebrew/opt/llvm/lib -v -Wl,-v CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o -o cmTC_fc385
+        /opt/homebrew/opt/llvm/bin/clang  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names -L/opt/homebrew/opt/llvm/lib -v -Wl,-v CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o -o cmTC_7aa45
         
       exitCode: 0
   -
@@ -2371,12 +2371,12 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
-        ignore line: [Change Dir: '/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-ZyFgfj']
+        ignore line: [Change Dir: '/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-vLjsBs']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_fc385/fast]
-        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_fc385.dir/build.make CMakeFiles/cmTC_fc385.dir/build]
-        ignore line: [Building C object CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/opt/homebrew/opt/llvm/bin/clang   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_7aa45/fast]
+        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_7aa45.dir/build.make CMakeFiles/cmTC_7aa45.dir/build]
+        ignore line: [Building C object CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/opt/homebrew/opt/llvm/bin/clang   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
         ignore line: [Homebrew clang version 23.1.6]
         ignore line: [Target: arm64-apple-darwin27.2.0]
         ignore line: [Thread model: posix]
@@ -2386,7 +2386,7 @@ events:
         ignore line: [User configuration file directory: /Users/abdulqadir/.config/clang]
         ignore line: [clang: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
         ignore line: [ (in-process)]
-        ignore line: [ "/opt/homebrew/Cellar/llvm/23.1.6/bin/clang-23" -cc1 -triple arm64-apple-macosx27.2.0 -Wundef-prefix=TARGET_OS_ -Werror=undef-prefix -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf-no-reserve -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fobjc-msgsend-class-selector-stubs -target-sdk-version=27.2 -fdepfile-entry=/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/SDKSettings.json -fcompatibility-qualified-id-block-type-checking -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.4a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -tune-cpu apple-m5 -debugger-tuning=lldb -gsimple-template-names=simple -debug-forward-template-params -fdebug-compilation-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-ZyFgfj -target-linker-version 27106.1 -v -fcoverage-compilation-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-ZyFgfj -resource-dir /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23 -dependency-file CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/local/include -internal-isystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/Library/Frameworks -ferror-limit 19 -stack-protector 1 -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fdwarf2-cfi-asm -o CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [ "/opt/homebrew/Cellar/llvm/23.1.6/bin/clang-23" -cc1 -triple arm64-apple-macosx27.2.0 -Wundef-prefix=TARGET_OS_ -Werror=undef-prefix -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf-no-reserve -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fobjc-msgsend-class-selector-stubs -target-sdk-version=27.2 -fdepfile-entry=/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/SDKSettings.json -fcompatibility-qualified-id-block-type-checking -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.4a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -tune-cpu apple-m5 -debugger-tuning=lldb -gsimple-template-names=simple -debug-forward-template-params -fdebug-compilation-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-vLjsBs -target-linker-version 27106.1 -v -fcoverage-compilation-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-vLjsBs -resource-dir /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23 -dependency-file CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/local/include -internal-isystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/Library/Frameworks -ferror-limit 19 -stack-protector 1 -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fdwarf2-cfi-asm -o CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
         ignore line: [clang -cc1 version 23.1.6 based upon LLVM 23.1.6 default target arm64-apple-darwin27.2.0]
         ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/local/include"]
         ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/Library/Frameworks"]
@@ -2397,8 +2397,8 @@ events:
         ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/Frameworks (framework directory)]
         ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/SubFrameworks (framework directory)]
         ignore line: [End of search list.]
-        ignore line: [Linking C executable cmTC_fc385]
-        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_fc385.dir/link.txt --verbose=1]
+        ignore line: [Linking C executable cmTC_7aa45]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7aa45.dir/link.txt --verbose=1]
         ignore line: [Homebrew clang version 23.1.6]
         ignore line: [Target: arm64-apple-darwin27.2.0]
         ignore line: [Thread model: posix]
@@ -2406,8 +2406,8 @@ events:
         ignore line: [Configuration file: /opt/homebrew/Cellar/llvm/23.1.6/etc/clang/arm64-apple-darwin27.cfg]
         ignore line: [System configuration file directory: /opt/homebrew/Cellar/llvm/23.1.6/etc/clang]
         ignore line: [User configuration file directory: /Users/abdulqadir/.config/clang]
-        link line: [ "/usr/bin/ld" -demangle -lto_library /opt/homebrew/Cellar/llvm/23.1.6/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_fc385 -L/opt/homebrew/opt/llvm/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o -lSystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/lib/darwin/libclang_rt.osx.a] ==> linker [/usr/bin/ld]
-        link line: [ "/usr/bin/ld" -demangle -lto_library /opt/homebrew/Cellar/llvm/23.1.6/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_fc385 -L/opt/homebrew/opt/llvm/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o -lSystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/lib/darwin/libclang_rt.osx.a]
+        link line: [ "/usr/bin/ld" -demangle -lto_library /opt/homebrew/Cellar/llvm/23.1.6/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_7aa45 -L/opt/homebrew/opt/llvm/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o -lSystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/lib/darwin/libclang_rt.osx.a] ==> linker [/usr/bin/ld]
+        link line: [ "/usr/bin/ld" -demangle -lto_library /opt/homebrew/Cellar/llvm/23.1.6/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_7aa45 -L/opt/homebrew/opt/llvm/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o -lSystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/lib/darwin/libclang_rt.osx.a]
           arg [/usr/bin/ld] ==> ignore
           arg [-demangle] ==> ignore
           arg [-lto_library] ==> ignore, skip following value
@@ -2424,12 +2424,12 @@ events:
           arg [-mllvm] ==> ignore
           arg [-enable-linkonceodr-outlining] ==> ignore
           arg [-o] ==> ignore, skip following value
-          arg [cmTC_fc385] ==> skip value of -o
+          arg [cmTC_7aa45] ==> skip value of -o
           arg [-L/opt/homebrew/opt/llvm/lib] ==> dir [/opt/homebrew/opt/llvm/lib]
           arg [-search_paths_first] ==> ignore
           arg [-headerpad_max_install_names] ==> ignore
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_fc385.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_7aa45.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [-lSystem] ==> lib [System]
           arg [/opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/lib/darwin/libclang_rt.osx.a] ==> lib [/opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/lib/darwin/libclang_rt.osx.a]
         linker tool for 'C': /usr/bin/ld 
@@ -2471,8 +2471,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-XG6XTv"
-      binary: "/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-XG6XTv"
+      source: "/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-MgoiyI"
+      binary: "/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-MgoiyI"
     cmakeVariables:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/opt/homebrew/Cellar/llvm/23.1.6/bin/clang-scan-deps"
       CMAKE_CXX_FLAGS: ""
@@ -2487,12 +2487,12 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: '/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-XG6XTv'
+        Change Dir: '/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-MgoiyI'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_74532/fast
-        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_74532.dir/build.make CMakeFiles/cmTC_74532.dir/build
-        Building CXX object CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o
-        /opt/homebrew/opt/llvm/bin/clang++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_932fc/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_932fc.dir/build.make CMakeFiles/cmTC_932fc.dir/build
+        Building CXX object CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o
+        /opt/homebrew/opt/llvm/bin/clang++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Homebrew clang version 23.1.6
         Target: arm64-apple-darwin27.2.0
         Thread model: posix
@@ -2502,7 +2502,7 @@ events:
         User configuration file directory: /Users/abdulqadir/.config/clang
         clang++: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
          (in-process)
-         "/opt/homebrew/Cellar/llvm/23.1.6/bin/clang-23" -cc1 -triple arm64-apple-macosx27.2.0 -Wundef-prefix=TARGET_OS_ -Werror=undef-prefix -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf-no-reserve -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fobjc-msgsend-class-selector-stubs -target-sdk-version=27.2 -fdepfile-entry=/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/SDKSettings.json -fcompatibility-qualified-id-block-type-checking -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.4a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -tune-cpu apple-m5 -debugger-tuning=lldb -gsimple-template-names=simple -debug-forward-template-params -fdebug-compilation-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-XG6XTv -target-linker-version 27106.1 -v -fcoverage-compilation-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-XG6XTv -resource-dir /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23 -dependency-file CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -internal-isystem /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/local/include -internal-isystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/Library/Frameworks -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fdwarf2-cfi-asm -o CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+         "/opt/homebrew/Cellar/llvm/23.1.6/bin/clang-23" -cc1 -triple arm64-apple-macosx27.2.0 -Wundef-prefix=TARGET_OS_ -Werror=undef-prefix -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf-no-reserve -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fobjc-msgsend-class-selector-stubs -target-sdk-version=27.2 -fdepfile-entry=/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/SDKSettings.json -fcompatibility-qualified-id-block-type-checking -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.4a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -tune-cpu apple-m5 -debugger-tuning=lldb -gsimple-template-names=simple -debug-forward-template-params -fdebug-compilation-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-MgoiyI -target-linker-version 27106.1 -v -fcoverage-compilation-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-MgoiyI -resource-dir /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23 -dependency-file CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -internal-isystem /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/local/include -internal-isystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/Library/Frameworks -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fdwarf2-cfi-asm -o CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         clang -cc1 version 23.1.6 based upon LLVM 23.1.6 default target arm64-apple-darwin27.2.0
         ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/local/include"
         ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/Library/Frameworks"
@@ -2514,8 +2514,8 @@ events:
          /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/Frameworks (framework directory)
          /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/SubFrameworks (framework directory)
         End of search list.
-        Linking CXX executable cmTC_74532
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_74532.dir/link.txt --verbose=1
+        Linking CXX executable cmTC_932fc
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_932fc.dir/link.txt --verbose=1
         Homebrew clang version 23.1.6
         Target: arm64-apple-darwin27.2.0
         Thread model: posix
@@ -2523,7 +2523,7 @@ events:
         Configuration file: /opt/homebrew/Cellar/llvm/23.1.6/etc/clang/arm64-apple-darwin27.cfg
         System configuration file directory: /opt/homebrew/Cellar/llvm/23.1.6/etc/clang
         User configuration file directory: /Users/abdulqadir/.config/clang
-         "/usr/bin/ld" -demangle -lto_library /opt/homebrew/Cellar/llvm/23.1.6/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_74532 -L/opt/homebrew/opt/llvm/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/lib/darwin/libclang_rt.osx.a
+         "/usr/bin/ld" -demangle -lto_library /opt/homebrew/Cellar/llvm/23.1.6/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_932fc -L/opt/homebrew/opt/llvm/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/lib/darwin/libclang_rt.osx.a
         @(#)PROGRAM:ld PROJECT:ld-27106.1
         BUILD 19:06:34 Oct 19 2026
         configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
@@ -2535,7 +2535,7 @@ events:
         	/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/lib/swift
         Framework search paths:
         	/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/Frameworks
-        /opt/homebrew/opt/llvm/bin/clang++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names -L/opt/homebrew/opt/llvm/lib -v -Wl,-v CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_74532
+        /opt/homebrew/opt/llvm/bin/clang++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names -L/opt/homebrew/opt/llvm/lib -v -Wl,-v CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_932fc
         
       exitCode: 0
   -
@@ -2577,12 +2577,12 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
-        ignore line: [Change Dir: '/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-XG6XTv']
+        ignore line: [Change Dir: '/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-MgoiyI']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_74532/fast]
-        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_74532.dir/build.make CMakeFiles/cmTC_74532.dir/build]
-        ignore line: [Building CXX object CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/opt/homebrew/opt/llvm/bin/clang++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_932fc/fast]
+        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_932fc.dir/build.make CMakeFiles/cmTC_932fc.dir/build]
+        ignore line: [Building CXX object CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/opt/homebrew/opt/llvm/bin/clang++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Homebrew clang version 23.1.6]
         ignore line: [Target: arm64-apple-darwin27.2.0]
         ignore line: [Thread model: posix]
@@ -2592,7 +2592,7 @@ events:
         ignore line: [User configuration file directory: /Users/abdulqadir/.config/clang]
         ignore line: [clang++: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
         ignore line: [ (in-process)]
-        ignore line: [ "/opt/homebrew/Cellar/llvm/23.1.6/bin/clang-23" -cc1 -triple arm64-apple-macosx27.2.0 -Wundef-prefix=TARGET_OS_ -Werror=undef-prefix -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf-no-reserve -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fobjc-msgsend-class-selector-stubs -target-sdk-version=27.2 -fdepfile-entry=/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/SDKSettings.json -fcompatibility-qualified-id-block-type-checking -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.4a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -tune-cpu apple-m5 -debugger-tuning=lldb -gsimple-template-names=simple -debug-forward-template-params -fdebug-compilation-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-XG6XTv -target-linker-version 27106.1 -v -fcoverage-compilation-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-XG6XTv -resource-dir /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23 -dependency-file CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -internal-isystem /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/local/include -internal-isystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/Library/Frameworks -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fdwarf2-cfi-asm -o CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [ "/opt/homebrew/Cellar/llvm/23.1.6/bin/clang-23" -cc1 -triple arm64-apple-macosx27.2.0 -Wundef-prefix=TARGET_OS_ -Werror=undef-prefix -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf-no-reserve -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fobjc-msgsend-class-selector-stubs -target-sdk-version=27.2 -fdepfile-entry=/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/SDKSettings.json -fcompatibility-qualified-id-block-type-checking -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.4a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -tune-cpu apple-m5 -debugger-tuning=lldb -gsimple-template-names=simple -debug-forward-template-params -fdebug-compilation-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-MgoiyI -target-linker-version 27106.1 -v -fcoverage-compilation-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles/CMakeScratch/TryCompile-MgoiyI -resource-dir /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23 -dependency-file CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -internal-isystem /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/local/include -internal-isystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/Library/Frameworks -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fdwarf2-cfi-asm -o CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [clang -cc1 version 23.1.6 based upon LLVM 23.1.6 default target arm64-apple-darwin27.2.0]
         ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/usr/local/include"]
         ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/Library/Frameworks"]
@@ -2604,8 +2604,8 @@ events:
         ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/Frameworks (framework directory)]
         ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/System/Library/SubFrameworks (framework directory)]
         ignore line: [End of search list.]
-        ignore line: [Linking CXX executable cmTC_74532]
-        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_74532.dir/link.txt --verbose=1]
+        ignore line: [Linking CXX executable cmTC_932fc]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_932fc.dir/link.txt --verbose=1]
         ignore line: [Homebrew clang version 23.1.6]
         ignore line: [Target: arm64-apple-darwin27.2.0]
         ignore line: [Thread model: posix]
@@ -2613,8 +2613,8 @@ events:
         ignore line: [Configuration file: /opt/homebrew/Cellar/llvm/23.1.6/etc/clang/arm64-apple-darwin27.cfg]
         ignore line: [System configuration file directory: /opt/homebrew/Cellar/llvm/23.1.6/etc/clang]
         ignore line: [User configuration file directory: /Users/abdulqadir/.config/clang]
-        link line: [ "/usr/bin/ld" -demangle -lto_library /opt/homebrew/Cellar/llvm/23.1.6/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_74532 -L/opt/homebrew/opt/llvm/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/lib/darwin/libclang_rt.osx.a] ==> linker [/usr/bin/ld]
-        link line: [ "/usr/bin/ld" -demangle -lto_library /opt/homebrew/Cellar/llvm/23.1.6/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_74532 -L/opt/homebrew/opt/llvm/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/lib/darwin/libclang_rt.osx.a]
+        link line: [ "/usr/bin/ld" -demangle -lto_library /opt/homebrew/Cellar/llvm/23.1.6/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_932fc -L/opt/homebrew/opt/llvm/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/lib/darwin/libclang_rt.osx.a] ==> linker [/usr/bin/ld]
+        link line: [ "/usr/bin/ld" -demangle -lto_library /opt/homebrew/Cellar/llvm/23.1.6/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_932fc -L/opt/homebrew/opt/llvm/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/lib/darwin/libclang_rt.osx.a]
           arg [/usr/bin/ld] ==> ignore
           arg [-demangle] ==> ignore
           arg [-lto_library] ==> ignore, skip following value
@@ -2631,12 +2631,12 @@ events:
           arg [-mllvm] ==> ignore
           arg [-enable-linkonceodr-outlining] ==> ignore
           arg [-o] ==> ignore, skip following value
-          arg [cmTC_74532] ==> skip value of -o
+          arg [cmTC_932fc] ==> skip value of -o
           arg [-L/opt/homebrew/opt/llvm/lib] ==> dir [/opt/homebrew/opt/llvm/lib]
           arg [-search_paths_first] ==> ignore
           arg [-headerpad_max_install_names] ==> ignore
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_74532.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_932fc.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lc++] ==> lib [c++]
           arg [-lSystem] ==> lib [System]
           arg [/opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/lib/darwin/libclang_rt.osx.a] ==> lib [/opt/homebrew/Cellar/llvm/23.1.6/lib/clang/23/lib/darwin/libclang_rt.osx.a]

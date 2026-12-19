@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmaths.a CMakeFiles/maths.dir/src/maths.cpp.o
+/opt/homebrew/opt/llvm/bin/llvm-ranlib libmaths.a

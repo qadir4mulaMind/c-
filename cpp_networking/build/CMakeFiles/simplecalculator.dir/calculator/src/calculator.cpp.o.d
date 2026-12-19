@@ -1,0 +1,24 @@
+CMakeFiles/simplecalculator.dir/calculator/src/calculator.cpp.o: \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk/SDKSettings.json \
+  /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/calculator/src/calculator.cpp \
+  /Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/calculator/include/calculator.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/stdexcept \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__config \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__config_site \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__configuration/abi.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__configuration/compiler.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__configuration/platform.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__configuration/attributes.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__configuration/hardening.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__configuration/experimental.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__configuration/language.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__configuration/utility.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__configuration/availability.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__configuration/diagnostic_suppression.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__configuration/namespace.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__configuration/pstl.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__exception/exception.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__fwd/string.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__fwd/memory.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__fwd/memory_resource.h \
+  /opt/homebrew/Cellar/llvm/23.1.6/bin/../include/c++/v1/__verbose_abort

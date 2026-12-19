@@ -1,1 +1,1 @@
-/opt/homebrew/opt/llvm/bin/clang++  -arch arm64 -dynamiclib -Wl,-headerpad_max_install_names -L/opt/homebrew/opt/llvm/lib -o libphysics.dylib -install_name @rpath/libphysics.dylib CMakeFiles/physics.dir/src/physics.cpp.o
+/opt/homebrew/opt/llvm/bin/clang++  -arch arm64 -dynamiclib -Wl,-headerpad_max_install_names -L/opt/homebrew/opt/llvm/lib -o "\$\"{CMAKE_BINARY_DIR}\"/libphysics.dylib" -install_name @rpath/libphysics.dylib CMakeFiles/physics.dir/src/physics.cpp.o

@@ -112,7 +112,7 @@ simplecalculator: CMakeFiles/simplecalculator.dir/src/main.cpp.o
 simplecalculator: CMakeFiles/simplecalculator.dir/calculator/src/calculator.cpp.o
 simplecalculator: CMakeFiles/simplecalculator.dir/build.make
 simplecalculator: maths/libmaths.a
-simplecalculator: physics/libphysics.dylib
+simplecalculator: physics/$$"{CMAKE_BINARY_DIR}"/libphysics.dylib
 simplecalculator: CMakeFiles/simplecalculator.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/abdulqadir/Desktop/workSpace/practice/c++/cpp_networking/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable simplecalculator"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/simplecalculator.dir/link.txt --verbose=$(VERBOSE)

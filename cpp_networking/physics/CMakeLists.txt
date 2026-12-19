@@ -8,6 +8,10 @@ set(SOURCES
     src/physics.cpp
 )
 
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY $"{CMAKE_BINARY_DIR}")
+set(CMAKE_LIBRARY_OUTPUT_DIRECTORY $"{CMAKE_BINARY_DIR}")
+set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY $"{CMAKE_BINARY_DIR}")
+
 add_library(physics SHARED ${SOURCES})
 
 target_compile_definitions(physics PRIVATE PHYSICS_EXPORT)
